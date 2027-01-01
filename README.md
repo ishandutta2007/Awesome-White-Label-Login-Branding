@@ -49,68 +49,68 @@ The global Customer Identity and Access Management (CIAM) and white-label authen
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Appwrite Auth](https://github.com/appwrite/appwrite)** [![GitHub stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
+- **[Appwrite Auth](https://github.com/appwrite/appwrite)** [![GitHub_Stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
   Open-source backend server offering complete authentication APIs and customizable email templates to build white-label login experiences.
 
-- **[PocketBase](https://github.com/pocketbase/pocketbase)** [![GitHub stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
+- **[PocketBase](https://github.com/pocketbase/pocketbase)** [![GitHub_Stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
   Lightweight open-source backend in a single Go binary providing built-in OAuth2/email auth APIs and customizable auth alert/verification templates.
 
-- **[Auth.js (NextAuth)](https://github.com/nextauthjs/next-auth)** [![GitHub stars](https://img.shields.io/github/stars/nextauthjs/next-auth?style=social&color=white)](https://github.com/nextauthjs/next-auth/stargazers)  
+- **[Auth.js (NextAuth)](https://github.com/nextauthjs/next-auth)** [![GitHub_Stars](https://img.shields.io/github/stars/nextauthjs/next-auth?style=social&color=white)](https://github.com/nextauthjs/next-auth/stargazers)  
   Popular open-source authentication library for web frameworks allowing seamless replacement of default sign-in pages with custom-branded routes.
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Widely adopted open-source Identity and Access Management (IAM) solution featuring a powerful FreeMarker theming engine for completely white-labeled login, registration, and account pages.
 
-- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub_Stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
   Lightweight open-source authentication and authorization server providing a clean, customizable single-sign-on portal for self-hosted environments.
 
-- **[Passport.js](https://github.com/jaredhanson/passport)** [![GitHub stars](https://img.shields.io/github/stars/jaredhanson/passport?style=social&color=white)](https://github.com/jaredhanson/passport/stargazers)  
+- **[Passport.js](https://github.com/jaredhanson/passport)** [![GitHub_Stars](https://img.shields.io/github/stars/jaredhanson/passport?style=social&color=white)](https://github.com/jaredhanson/passport/stargazers)  
   Unopinionated, middleware-based Node.js authentication with 100% custom frontend rendering.
 
-- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Flexible, open-source Identity Provider (IdP) supporting custom flow stages, custom CSS, branded tenants, and white-labeled login interfaces.
 
-- **[SuperTokens](https://github.com/supertokens/supertokens-core)** [![GitHub stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
+- **[SuperTokens](https://github.com/supertokens/supertokens-core)** [![GitHub_Stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
   Open-source user authentication alternative offering both pre-built UI components with deep CSS/component overrides and headless SDKs for full brand ownership.
 
-- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
+- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
   Cloud-native, headless user management and authentication system that decouples backend identity logic from your completely custom-designed frontend UI.
 
-- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
+- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub_Stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
   UI-first open-source Identity and Access Management (IAM) platform built on Casbin, supporting custom login themes, OAuth/OIDC, and multi-tenant branding.
 
-- **[Better Auth](https://github.com/better-auth/better-auth)** [![GitHub stars](https://img.shields.io/github/stars/better-auth/better-auth?style=social&color=white)](https://github.com/better-auth/better-auth/stargazers)  
+- **[Better Auth](https://github.com/better-auth/better-auth)** [![GitHub_Stars](https://img.shields.io/github/stars/better-auth/better-auth?style=social&color=white)](https://github.com/better-auth/better-auth/stargazers)  
   Comprehensive, framework-agnostic TypeScript authentication library giving developers complete control over database schemas and custom frontend login components.
 
-- **[Dex](https://github.com/dexidp/dex)** [![GitHub stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
+- **[Dex](https://github.com/dexidp/dex)** [![GitHub_Stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
   Federated OpenID Connect identity provider with customizable HTML/CSS web templates.
 
-- **[Logto](https://github.com/logto-io/logto)** [![GitHub stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
+- **[Logto](https://github.com/logto-io/logto)** [![GitHub_Stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
   Open-source Auth0 alternative featuring an intuitive live sign-in experience previewer, custom CSS editor, dark mode, and brand asset management.
 
-- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
+- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub_Stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
   Turnkey open-source identity infrastructure with multi-tenancy at its core, allowing per-organization custom branding, logos, colors, and custom login UIs.
 
-- **[Hanko](https://github.com/teamhanko/hanko)** [![GitHub stars](https://img.shields.io/github/stars/teamhanko/hanko?style=social&color=white)](https://github.com/teamhanko/hanko/stargazers)  
+- **[Hanko](https://github.com/teamhanko/hanko)** [![GitHub_Stars](https://img.shields.io/github/stars/teamhanko/hanko?style=social&color=white)](https://github.com/teamhanko/hanko/stargazers)  
   Modern, passkey-first open-source authentication solution providing customizable `<hanko-auth>` web components styled via CSS variables and parts.
 
-- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
+- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub_Stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
   Identity management platform written in Rust featuring a modern, fast, and customizable web authentication interface with native WebAuthn support.
 
-- **[Keycloakify](https://github.com/keycloakify/keycloakify)** [![GitHub stars](https://img.shields.io/github/stars/keycloakify/keycloakify?style=social&color=white)](https://github.com/keycloakify/keycloakify/stargazers)  
+- **[Keycloakify](https://github.com/keycloakify/keycloakify)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloakify/keycloakify?style=social&color=white)](https://github.com/keycloakify/keycloakify/stargazers)  
   Specialized open-source build tool enabling developers to create type-safe, modern Keycloak login and account themes using React, Tailwind CSS, and Vite.
 
-- **[Supabase Auth (GoTrue)](https://github.com/supabase/auth)** [![GitHub stars](https://img.shields.io/github/stars/supabase/auth?style=social&color=white)](https://github.com/supabase/auth/stargazers)  
+- **[Supabase Auth (GoTrue)](https://github.com/supabase/auth)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/auth?style=social&color=white)](https://github.com/supabase/auth/stargazers)  
   Open-source JWT-based authentication server paired with customizable Auth UI libraries for React, Vue, and Svelte.
 
-- **[FusionAuth (Community Edition)](https://github.com/FusionAuth/fusionauth-containers)** [![GitHub stars](https://img.shields.io/github/stars/FusionAuth/fusionauth-containers?style=social&color=white)](https://github.com/FusionAuth/fusionauth-containers/stargazers)  
+- **[FusionAuth (Community Edition)](https://github.com/FusionAuth/fusionauth-containers)** [![GitHub_Stars](https://img.shields.io/github/stars/FusionAuth/fusionauth-containers?style=social&color=white)](https://github.com/FusionAuth/fusionauth-containers/stargazers)  
   Developer-focused identity platform offering a full FreeMarker theme editor to customize every HTML page, form, and email template.
 
 ### 🧩 Additional Strong Open-Source Options
 
-- **[Shadcn UI](https://github.com/shadcn-ui/ui)** [![GitHub stars](https://img.shields.io/github/stars/shadcn-ui/ui?style=social&color=white)](https://github.com/shadcn-ui/ui/stargazers) for copy-paste, Tailwind-styled accessible login and registration components.
-- **[Lucia Auth](https://github.com/lucia-auth/lucia)** [![GitHub stars](https://img.shields.io/github/stars/lucia-auth/lucia?style=social&color=white)](https://github.com/lucia-auth/lucia/stargazers) patterns and session management resources for building bespoke authentication from scratch.
-- **[Janssen Project](https://github.com/JanssenProject/jans)** [![GitHub stars](https://img.shields.io/github/stars/JanssenProject/jans?style=social&color=white)](https://github.com/JanssenProject/jans/stargazers) for enterprise-grade, open-source identity management with customizable XHTML/CSS authentication pages.
+- **[Shadcn UI](https://github.com/shadcn-ui/ui)** [![GitHub_Stars](https://img.shields.io/github/stars/shadcn-ui/ui?style=social&color=white)](https://github.com/shadcn-ui/ui/stargazers) for copy-paste, Tailwind-styled accessible login and registration components.
+- **[Lucia Auth](https://github.com/lucia-auth/lucia)** [![GitHub_Stars](https://img.shields.io/github/stars/lucia-auth/lucia?style=social&color=white)](https://github.com/lucia-auth/lucia/stargazers) patterns and session management resources for building bespoke authentication from scratch.
+- **[Janssen Project](https://github.com/JanssenProject/jans)** [![GitHub_Stars](https://img.shields.io/github/stars/JanssenProject/jans?style=social&color=white)](https://github.com/JanssenProject/jans/stargazers) for enterprise-grade, open-source identity management with customizable XHTML/CSS authentication pages.
 
 **Frameworks for building custom systems**: Combine **Ory Kratos**, **Keycloak + Keycloakify**, or **Better Auth** with **Tailwind CSS** and **Shadcn UI** to deliver pixel-perfect, multi-tenant white-label login portals.
 
