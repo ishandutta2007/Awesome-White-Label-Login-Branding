@@ -2,7 +2,7 @@
 
 # Awesome-White-Label-Login-Branding
 
-# Top White-Label Login Branding Ecosystem
+## Top White-Label Login Branding Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Custom Authentication UIs, Hosted Login Pages, Multi-Tenant Branding & Identity Styling*  
