@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="pillGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="pillGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Animated Background Floating Elements -->
+  <g opacity="0.6">
+    <rect x="60" y="40" width="220" height="44" rx="22" fill="url(#pillGrad1)" stroke="#818cf8" stroke-opacity="0.3">
+      <animate attributeName="y" values="40;28;40" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="920" y="55" width="200" height="40" rx="20" fill="url(#pillGrad2)" stroke="#38bdf8" stroke-opacity="0.3">
+      <animate attributeName="y" values="55;70;55" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="120" y="215" width="180" height="38" rx="19" fill="url(#pillGrad2)" stroke="#38bdf8" stroke-opacity="0.25">
+      <animate attributeName="y" values="215;200;215" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="860" y="205" width="250" height="46" rx="23" fill="url(#pillGrad1)" stroke="#a855f7" stroke-opacity="0.3">
+      <animate attributeName="y" values="205;220;205" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="1050" cy="145" r="55" fill="none" stroke="#6366f1" stroke-width="1.5" stroke-opacity="0.25" stroke-dasharray="6 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 1050 145" to="360 1050 145" dur="24s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="150" cy="145" r="45" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.2" stroke-dasharray="4 6">
+      <animateTransform attributeName="transform" type="rotate" from="360 150 145" to="0 150 145" dur="20s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="138" font-size="42" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome White-Label Login Branding
+    </text>
+    <text x="600" y="182" font-size="20" font-weight="400" fill="#cbd5e1">
+      Custom Authentication UIs, Hosted Login Pages &amp; Multi-Tenant Identity Styling
+    </text>
+  </g>
+</svg>
